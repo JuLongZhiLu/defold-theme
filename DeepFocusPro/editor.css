@@ -1,0 +1,213 @@
+* {
+    /* =========================================================
+       Deep Focus Pro
+       ========================================================= */
+
+    /* =========================================================
+       Backgrounds
+       ========================================================= */
+
+    -df-background-darker:    #13141c;
+    -df-background:           #1a1b26;
+    -df-background-lightish:  #1f2335;
+    -df-background-light:     #24283b;
+    -df-background-lighter:   #2b3047;
+    -df-background-input:     #1d2030;
+
+    /* =========================================================
+       Components
+       ========================================================= */
+
+    -df-component-darker:     #1a1d2b;
+    -df-component-dark:       #24283b;
+    -df-component-light:      #363d59;
+    -df-component-lighter:    #4a547a;
+
+    -df-component-icon:       #7b88b8;
+
+    /* =========================================================
+       Text
+       ========================================================= */
+
+    -df-text-dark:            #6b7394;
+    -df-text:                 #c0caf5;
+    -df-text-light:           #e5e9ff;
+    -df-text-selected:        #ffffff;
+
+    /* =========================================================
+       Red
+       ========================================================= */
+
+    -df-defold-red-dark:      #c53b53;
+    -df-defold-red:           #f7768e;
+    -df-defold-red-light:     #ff96ab;
+
+    /* =========================================================
+       Yellow
+       ========================================================= */
+
+    -df-defold-yellow-dark:   #c09153;
+    -df-defold-yellow:        #e0af68;
+    -df-defold-yellow-light:  #f0c27c;
+    -df-defold-yellow-lighter:#f6d28f;
+
+    /* =========================================================
+       Green
+       ========================================================= */
+
+    -df-defold-green-dark:    #7da95b;
+    -df-defold-green:         #9ece6a;
+    -df-defold-green-light:   #b3e28a;
+    -df-defold-green-lighter: #c6ef9d;
+
+    /* =========================================================
+       Orange
+       ========================================================= */
+
+    -df-defold-orange-dark:   #d17b49;
+    -df-defold-orange:        #ff9e64;
+    -df-defold-orange-light:  #ffb27f;
+
+    /* =========================================================
+       Blue
+       ========================================================= */
+
+    -df-defold-blue-dark:     #5870c7;
+    -df-defold-blue:          #7aa2f7;
+    -df-defold-blue-light:    #94b8ff;
+    -df-defold-blue-lighter:  #b5ccff;
+
+    /* =========================================================
+       Status
+       ========================================================= */
+
+    -df-error-severity-fatal:       -df-defold-red;
+    -df-error-severity-fatal-dim:   -df-defold-red-dark;
+
+    -df-error-severity-warning:     -df-defold-yellow;
+    -df-error-severity-warning-dim: -df-defold-yellow-dark;
+
+    -df-error-severity-info:        -df-defold-blue;
+
+    /* =========================================================
+       Lua Syntax
+       ========================================================= */
+
+    /* libraries / helpers */
+    -df-script-helper:         #7dcfff;
+
+    /* self */
+    -df-script-self:           #bb9af7;
+
+    /* logic */
+    -df-script-logic:          #c0a6ff;
+
+    /* constants */
+    -df-script-constant:       #ff9e64;
+
+    /* function names */
+    -df-script-function:       #7aa2f7;
+
+    /* keywords */
+    -df-script-keyword:        #9d7cd8;
+
+    /* operators */
+    -df-script-operator:       #89ddff;
+
+    /* strings */
+    -df-script-string:         #9ece6a;
+
+    /* comments */
+    -df-script-comment:        #5a6389;
+
+    /* numbers */
+    -df-script-number:         #ffb86c;
+
+    /* intellisense */
+    -df-script-intellisense:   #7dcfff;
+
+    /* =========================================================
+       File Tree
+       ========================================================= */
+
+    -df-folder:                #5f678d;
+    -df-folder-active:         #7aa2f7;
+
+    -df-unknown-file:          #687090;
+    -df-unknown-file-active:   #c0caf5;
+
+    -df-design-file:           #7aa2f7;
+    -df-design-file-active:    #a6c1ff;
+
+    -df-script-file:           #e0af68;
+    -df-script-file-active:    #f3c987;
+
+    -df-property-file:         #9ece6a;
+    -df-property-file-active:  #b7e892;
+}
+
+/* =========================================================
+   Extra UI Overrides
+   ========================================================= */
+
+/* Tree view */
+.tree-view {
+    -fx-background-color: #1a1b26;
+}
+
+/* Editor background */
+.code-editor {
+    -fx-background-color: #1a1b26;
+}
+
+/* Input fields */
+.text-field,
+.text-area {
+    -fx-background-color: #1d2030;
+    -fx-text-fill: #c0caf5;
+    -fx-highlight-fill: #3b4261;
+}
+
+/* Tabs */
+.tab-pane {
+    -fx-background-color: #1a1b26;
+}
+
+.tab {
+    -fx-background-color: #24283b;
+}
+
+.tab:selected {
+    -fx-background-color: #2b3047;
+}
+
+/* Scroll bars */
+.scroll-bar {
+    -fx-background-color: #1f2335;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #3b4261;
+    -fx-background-radius: 4px;
+}
+
+/* Split pane divider */
+.split-pane-divider {
+    -fx-background-color: #24283b;
+}
+
+/* List views */
+.list-view {
+    -fx-background-color: #1a1b26;
+}
+
+/* Context menus */
+.context-menu {
+    -fx-background-color: #24283b;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #24283b;
+    -fx-text-fill: #c0caf5;
+}

@@ -1,0 +1,35 @@
+* {
+	/* Background */
+	-df-background-darker:    #141516;
+	-df-background:           #1b1c1e;
+	-df-background-lightish:  #202224;
+	-df-background-light:     #26282b;
+	-df-background-lighter:   #313438;
+	-df-background-input:     #202224;
+
+	/* Components */
+	-df-component-darker:     #1b1c1e;
+	-df-component-dark:       #2a2d31;
+	-df-component-light:      #383c40;
+	-df-component-lighter:    #454a50;
+	-df-component-icon:       #7d848c;
+
+	/* Text */
+	-df-text-dark:            #666c73;
+	-df-text:                 #aab2bd;
+	-df-text-light:           #eceff4;
+	-df-text-selected:        #ffffff;
+
+	/* Syntax */
+	-df-script-helper:        #8ca0aa;
+	-df-script-self:          #b2a7b8;
+	-df-script-logic:         #c0a58c;
+	-df-script-constant:      #c3b7c8;
+	-df-script-function:      #9aac98;
+	-df-script-keyword:       #b98b73;
+	-df-script-operator:      #8fa0aa;
+	-df-script-string:        #d2bf8a;
+	-df-script-comment:       #5d646c;
+	-df-script-number:        #95a2c4;
+	-df-script-intellisense:  #89a0aa;
+}
